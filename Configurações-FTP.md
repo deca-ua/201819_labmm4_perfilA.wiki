@@ -11,8 +11,8 @@ Para configurar o FTP no PhpStorm deverá aceder a (Tools- > Deployment-> Config
 * FTP host: labmm.clients.ua.pt
 * User name e Password: credenciais privadas de acesso ftp
 * Root path: /[login] (pode clicar no botão "Autodetect"
-* Web server root URL: http://labmm.clients.ua.pt/deca_17L4/
-* URL a introduzir no browser: http://labmm.clients.ua.pt/deca_17L4/[login]
+* Web server root URL: http://labmm.clients.ua.pt/deca_18L4/
+* URL a introduzir no browser: http://labmm.clients.ua.pt/deca_18L4/[login]
 * Se tiver problemas na ligação FTP, na área de opções avançadas poderá ser necessário ativar a opção "modo passivo"
 
 ## Separador Mappings
